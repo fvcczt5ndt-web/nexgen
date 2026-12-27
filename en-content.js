@@ -438,8 +438,6 @@ module.exports = {
   },
 
   people: {
-    omar: { role: 'Head Of Fintech', note: 'Oversees NEXGEN’s financial technology portfolio, including digital onboarding platforms, compliance solutions, and financial infrastructure serving banks, investment firms, and enterprises.' },
-    jernej: { role: 'Head Of Renewable Energy', note: 'Leads NEXGEN’s renewable energy initiatives, overseeing decarbonization projects, water-energy recovery solutions, and strategic partnerships with utilities and infrastructure operators across the GCC.' },
     moatassem: { role: 'Head of AI &amp; Digital Transformation', note: 'Leads NEXGEN’s artificial intelligence and digital transformation agenda.' },
     abdullah: { alt: 'Abdullah Sultan AlMutairi, Chairman &amp; CEO of NEXGEN Holdings' },
     advisorAlenezi: { role: 'Shadow Executive · C-Suite Advisory' },

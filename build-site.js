@@ -68,8 +68,6 @@ const ESAAL_ADVISORS = ['Mohamed Roushdy, MBA', 'Sreela Sreenarayanan', 'Ashutos
 /* NEXGEN's own people. `latin` is the name as it appears on the English site;
    the Arabic locale may carry its own rendering in T.people[key].name. */
 const LEADERSHIP = [
-  { key: 'omar',       file: 'team-omar.webp',      latin: 'Omar Almutairi',       altKey: 'omar' },
-  { key: 'jernej',     file: 'team-jernej.webp',    latin: 'Jernej Hercog',        altKey: 'jernej' },
   { key: 'moatassem',  file: 'team-moatassem.webp', latin: 'Moatassem Abdelhaleem', altKey: 'moatassem' },
 ];
 
@@ -452,10 +450,8 @@ ${pillarSections(T, ctx, 3, 4)}
 function aboutBody(T, ctx) {
   const p = T.pages.about;
   const alts = T.imgAlts || {};
-  const lead0 = LEADERSHIP[0], lead1 = LEADERSHIP[1], lead2 = LEADERSHIP[2];
-  const p0 = person(T, lead0.key, lead0.latin);
-  const p1 = person(T, lead1.key, lead1.latin);
-  const p2 = person(T, lead2.key, lead2.latin);
+  const lead = LEADERSHIP[0];
+  const leader = person(T, lead.key, lead.latin);
   const adv0 = person(T, ADVISORS[0].key, ADVISORS[0].latin);
   const adv1 = person(T, ADVISORS[1].key, ADVISORS[1].latin);
   const founderRole = (T.people.abdullah || {}).role || 'Chairman &amp; CEO';
@@ -532,29 +528,13 @@ ${p.values.map((v) => `        <li>${v}</li>`).join('\n')}
         <p class="eyebrow">${p.leadershipEyebrow}</p>
         <h2>${p.leadershipH2}</h2>
       </div>
-      <div class="grid grid-3 mt-4">
+      <div class="leadership-grid mt-4">
         <article class="person reveal">
-          <div class="person__media"><img src="${ctx.A}img/${lead0.file}" alt="${p0.name}, ${p0.role}" loading="lazy" decoding="async"></div>
+          <div class="person__media"><img src="${ctx.A}img/${lead.file}" alt="${leader.name}, ${leader.role}" loading="lazy" decoding="async"></div>
           <div class="person__body">
-            <h3 class="person__name">${p0.name}</h3>
-            <p class="person__role">${p0.role}</p>
-            <p class="person__note">${p0.note}</p>
-          </div>
-        </article>
-        <article class="person reveal" data-delay="1">
-          <div class="person__media"><img src="${ctx.A}img/${lead1.file}" alt="${p1.name}, ${p1.role}" loading="lazy" decoding="async"></div>
-          <div class="person__body">
-            <h3 class="person__name">${p1.name}</h3>
-            <p class="person__role">${p1.role}</p>
-            <p class="person__note">${p1.note}</p>
-          </div>
-        </article>
-        <article class="person reveal" data-delay="2">
-          <div class="person__media"><img src="${ctx.A}img/${lead2.file}" alt="${p2.name}, ${p2.role}" loading="lazy" decoding="async"></div>
-          <div class="person__body">
-            <h3 class="person__name">${p2.name}</h3>
-            <p class="person__role">${p2.role}</p>
-            <p class="person__note">${p2.note}</p>
+            <h3 class="person__name">${leader.name}</h3>
+            <p class="person__role">${leader.role}</p>
+            <p class="person__note">${leader.note}</p>
           </div>
         </article>
       </div>

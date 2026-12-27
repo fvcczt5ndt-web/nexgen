@@ -1094,6 +1094,11 @@ main > .next + .section {
 }
 
 .person { text-align: start; }
+.leadership-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 23rem);
+  justify-content: center;
+}
 .person__media { overflow: hidden; border-radius: var(--radius-lg); background: var(--panel-2); }
 .person__media img {
   width: 100%;
