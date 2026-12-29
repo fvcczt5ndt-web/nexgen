@@ -197,7 +197,7 @@ module.exports = {
       specH: 'HydroXS Specifications',
       specList: [
         'Scalable from 10 kW to 2 MW',
-        'Installs in pipe diameters of 4-110 inches <span class="nowrap">(5-280 cm)</span>',
+        'Pipe diameters: 4–110 inches.',
         'Made in the USA',
         'Patent issued, with additional patents pending',
       ],
